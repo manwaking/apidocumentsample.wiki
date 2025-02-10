@@ -1,0 +1,24 @@
+This is the technical writing
+# API document
+## introduction
+what is stipe, what is api all about REST/SOAP, use this api for...financial services of online stores
+## how to connect to this api
+Base url:
+you also need to register, account on stripe.com to be able to get full access
+## how to authentication to stripe
+gothere..do that obtain api key ..
+authentication support
+bearer token
+put example
+
+## request
+what request we can use
+## response
+what response we can expect
+## schema
+## functionality
+what you can do with this api
+
+as a developer using api, you 
+
+
