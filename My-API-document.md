@@ -9,12 +9,12 @@ you also need to register, account on stripe.com to be able to get full access
 gothere..do that obtain api key ..
 authentication support
 bearer token
-put example
-
+put `exampl`e
+`GET`
 ## request
 what request we can use
 ## response
-what response we can expect
+what `r`espon`s`e we can expect
 ## schema
 ## functionality
 what you can do with this api
