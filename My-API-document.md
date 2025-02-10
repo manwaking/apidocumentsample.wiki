@@ -21,4 +21,27 @@ what you can do with this api
 
 as a developer using api, you 
 
+{{baseUrl}}/v1/balance
 
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "aud",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "aud",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
